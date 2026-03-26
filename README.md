@@ -1,9 +1,23 @@
 # A From-Scratch Implementation of HDBSCAN
 
+## Overview
+
+This repository contains an exploratory, from-scratch implementation of the HDBSCAN clustering algorithm in Python. The goal of the project was to develop a deeper understanding of the algorithm’s structure, including its hierarchical construction, stability-based cluster selection, and the role of mutual reachability distances.
+
+The implementation focuses on transparency and experimentation, with all intermediate steps exposed for inspection and modification.
+
+This is a work-in-progress implementation intended for learning and experimentation rather than production use.
+
 ## Status
-This project is nearly complete. The main HDBSCAN pipeline is fully
-implemented, and the remaining tasks involve small fixes related to label
-assignment and dendogram consistency.
+
+The main components of the HDBSCAN pipeline are implemented, including:
+
+- mutual reachability graph construction  
+- minimum spanning tree (MST) computation  
+- hierarchy and condensed tree generation  
+- cluster stability calculation and selection (EOM)
+
+Some components (e.g., aspects of MST construction and cluster consistency) are still being refined, and the implementation may differ from reference libraries in certain edge cases.
 
 
 ## Introduction / Motivation
